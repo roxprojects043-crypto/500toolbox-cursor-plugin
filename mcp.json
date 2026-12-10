@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "500toolbox": {
+      "url": "https://api.500toolbox.com/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_KEY}"
+      }
+    }
+  }
+}
