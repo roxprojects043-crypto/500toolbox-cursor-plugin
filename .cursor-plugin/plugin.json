@@ -1,0 +1,25 @@
+{
+  "name": "500toolbox",
+  "description": "Hosted MCP server with 30 tools for network checks, SEO, hashing, and PDF and image utilities. Free tier: 100 credits per month plus 200 welcome credits.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hami Tech"
+  },
+  "homepage": "https://www.500toolbox.com/api/mcp",
+  "repository": "https://github.com/roxprojects043-crypto/500toolbox-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "pdf", "seo", "network", "image", "hashing"],
+  "logo": "logo.png",
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "API_KEY": {
+        "type": "string",
+        "title": "500Toolbox API key",
+        "description": "Bearer API key for the 500Toolbox MCP server. Get a free key at https://www.500toolbox.com/api/dashboard/keys"
+      }
+    },
+    "required": ["API_KEY"]
+  }
+}
